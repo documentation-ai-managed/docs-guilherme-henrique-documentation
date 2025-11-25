@@ -1,0 +1,99 @@
+---
+title: Introduction
+description: Overview of HugeDomains and its core capabilities
+---
+
+## Getting Started
+
+HugeDomains is the world leader in premium domain names, offering a comprehensive platform to discover, evaluate, and acquire the perfect domain for your business or project. Whether you're launching a new website, rebranding an existing company, or expanding your online presence, our platform provides powerful tools to find available domains that match your vision.
+
+<Columns cols={3}>
+  <Card title="Domain Search" icon="search" href="domain-search">
+    Discover premium domains with advanced filters and suggestions.
+  </Card>
+  <Card title="Secure Purchasing" icon="lock" href="purchasing">
+    Complete transactions with confidence using our secure payment system.
+  </Card>
+  <Card title="Account Management" icon="user" href="account-management">
+    Manage your domains, renewals, and preferences from one dashboard.
+  </Card>
+</Columns>
+
+## Key Features
+
+Our platform stands out with cutting-edge features designed for domain enthusiasts and businesses alike. The search engine leverages AI to suggest creative domain variations, while our marketplace connects buyers with premium sellers directly.
+
+<Tabs>
+  <Tab title="Search Tools" icon="search">
+    Utilize advanced search capabilities including keyword matching, category filtering, and availability checking.
+
+    <CodeGroup tabs="Web Interface,API">
+      ````javascript
+      // Search for domains using our API
+      const domains = await searchDomains({
+        keyword: 'example',
+        tld: 'com',
+        minLength: 3
+      });
+      ````
+      ````python
+      # Python example for domain search
+      domains = api.search_domains(
+          keyword='example',
+          tld='com',
+          min_length=3
+      )
+      ````
+    </CodeGroup>
+  </Tab>
+  <Tab title="Purchase Process" icon="credit-card">
+    Experience a streamlined purchasing workflow with escrow protection and instant domain transfers.
+
+    <Steps>
+      <Step title="Find Domain" icon="search">
+        Use our search tools to locate your ideal domain name.
+      </Step>
+      <Step title="Add to Cart" icon="shopping-cart">
+        Select your preferred domain and proceed to checkout.
+      </Step>
+      <Step title="Complete Payment" icon="credit-card">
+        Secure payment processing with multiple options available.
+      </Step>
+      <Step title="Domain Transfer" icon="refresh-cw">
+        Automatic domain transfer to your registrar account.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+<Callout kind="info">
+  All domain purchases include free privacy protection and DNS management for the first year.
+</Callout>
+
+## Why Choose HugeDomains?
+
+With over two decades of experience, we've helped millions of customers find their perfect domain names. Our platform offers unparalleled selection, competitive pricing, and expert support throughout your domain acquisition journey.
+
+<Expandable title="Pricing Information" default-open="false">
+  Domain pricing varies by extension and popularity. Premium domains start at $99, while standard registrations begin at $9.99 annually. Bulk discounts and promotional offers are frequently available.
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="Domain Extensions Supported" default-open="false">
+    We support over 500 domain extensions including .com, .net, .org, .io, .co, and country-specific TLDs.
+  </Expandable>
+  <Expandable title="International Domains" default-open="false">
+    Find domains in various languages and scripts, with support for internationalized domain names (IDNs).
+  </Expandable>
+</ExpandableGroup>
+
+<Update label="2024-10-01" description="v3.0.0" tags={["feature", "improvement"]}>
+  ## New Features
+  - Enhanced AI-powered domain suggestions
+  - Improved mobile app experience
+  - New bulk purchase options
+
+  ## Improvements
+  - Faster search results
+  - Better filtering capabilities
+</Update>

@@ -1,0 +1,105 @@
+---
+title: Domain Search
+description: Advanced tools for finding the perfect domain name
+---
+
+## Overview
+
+The domain search functionality at HugeDomains provides powerful tools to help you discover available domain names that match your criteria. Whether you're looking for a specific name or exploring creative alternatives, our advanced search engine makes the process efficient and intuitive.
+
+<Columns cols={2}>
+  <Card title="Keyword Search" icon="search" href="#keyword-search">
+    Find domains containing specific words or phrases.
+  </Card>
+  <Card title="Advanced Filters" icon="filter" href="#advanced-filters">
+    Refine results by length, extension, and availability.
+  </Card>
+</Columns>
+
+## Keyword Search
+
+Start your domain hunt by entering keywords related to your business or project. Our search engine will return exact matches and suggest variations based on popularity and availability.
+
+<Tabs>
+  <Tab title="Exact Match" icon="target">
+    Search for domains that exactly match your keyword.
+
+    ````javascript
+    const results = await searchDomains({
+      query: 'example',
+      exact: true
+    });
+    ````
+  </Tab>
+  <Tab title="Suggestions" icon="lightbulb">
+    Get AI-generated domain name suggestions.
+
+    ````python
+    suggestions = api.get_suggestions(
+        keyword='example',
+        style='creative'
+    )
+    ````
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Use hyphens or numbers in your search to find more available domains, such as `my-example-site.com`.
+</Callout>
+
+## Advanced Filters
+
+Refine your search results using our comprehensive filtering options to narrow down the perfect domain for your needs.
+
+<Steps>
+  <Step title="Set Criteria" icon="settings">
+    Choose your preferred domain length, extension, and price range.
+  </Step>
+  <Step title="Apply Filters" icon="filter">
+    Filter results by availability, premium status, and registration date.
+  </Step>
+  <Step title="Save Searches" icon="bookmark">
+    Save your favorite searches for future reference.
+  </Step>
+</Steps>
+
+## Search Tips
+
+| Tip Category | Description |
+|--------------|-------------|
+| Length | Shorter domains (under 15 characters) are more memorable |
+| Extensions | `.com` is most popular, but consider `.io` for tech projects |
+| Keywords | Include relevant keywords for better SEO potential |
+| Availability | Check social media handles for brand consistency |
+
+<Expandable title="Bulk Search" default-open="false">
+  Upload a list of domain names to check availability in bulk. This feature is perfect for agencies managing multiple client domains.
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="Domain Categories" default-open="false">
+    Browse domains by category such as business, technology, health, or education to find industry-specific names.
+  </Expandable>
+  <Expandable title="Premium Domains" default-open="false">
+    Discover high-value domains with established traffic and backlinks at premium pricing.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="info">
+  All searches are performed in real-time against global domain registries for the most accurate availability information.
+</Callout>
+
+## Troubleshooting
+
+If you're having trouble finding available domains, try these strategies:
+
+- Use alternative spellings or synonyms
+- Consider different extensions beyond `.com`
+- Experiment with numbers or hyphens
+- Look for expired domains in auctions
+
+<Update label="2024-09-15" description="v2.5.0" tags={["improvement"]}>
+  ## Improvements
+  - Enhanced search speed with new indexing
+  - Better suggestion algorithms
+</Update>

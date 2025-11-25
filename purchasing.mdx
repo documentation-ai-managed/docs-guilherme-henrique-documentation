@@ -1,0 +1,113 @@
+---
+title: Purchasing
+description: Secure and streamlined domain purchasing process
+---
+
+## Purchase Overview
+
+Purchasing a domain through HugeDomains is designed to be secure, fast, and user-friendly. Our platform handles the entire transaction process, from selection to registration, ensuring your domain is transferred safely to your account.
+
+<Columns cols={3}>
+  <Card title="Secure Checkout" icon="lock" href="#checkout">
+    Encrypted payment processing with multiple options.
+  </Card>
+  <Card title="Instant Transfer" icon="refresh-cw" href="#transfer">
+    Automatic domain transfer upon successful payment.
+  </Card>
+  <Card title="Support" icon="help-circle" href="#support">
+    24/7 customer support throughout the purchase process.
+  </Card>
+</Columns>
+
+## Checkout Process
+
+Our checkout system is optimized for security and speed, allowing you to complete your domain purchase in just a few steps.
+
+<Steps>
+  <Step title="Review Cart" icon="shopping-cart">
+    Verify your selected domains and pricing.
+  </Step>
+  <Step title="Enter Details" icon="user">
+    Provide registration information and contact details.
+  </Step>
+  <Step title="Payment" icon="credit-card">
+    Choose your payment method and complete transaction.
+  </Step>
+  <Step title="Confirmation" icon="check-circle">
+    Receive confirmation email and domain access.
+  </Step>
+</Steps>
+
+<Callout kind="danger">
+  Never share your payment information outside of our secure checkout page to avoid potential security risks.
+</Callout>
+
+## Payment Options
+
+We accept various payment methods to accommodate different preferences and ensure convenient transactions.
+
+<Tabs>
+  <Tab title="Credit Cards" icon="credit-card">
+    Visa, Mastercard, American Express accepted.
+
+    ````javascript
+    const payment = {
+      method: 'credit_card',
+      card: {
+        number: '4111111111111111',
+        expiry: '12/25',
+        cvv: '123'
+      }
+    };
+    ````
+  </Tab>
+  <Tab title="PayPal" icon="dollar-sign">
+    Secure payment through PayPal account.
+
+    ````python
+    payment = api.create_payment(
+        method='paypal',
+        amount=19.99,
+        currency='USD'
+    )
+    ````
+  </Tab>
+  <Tab title="Bank Transfer" icon="building">
+    Direct bank transfer for larger purchases.
+  </Tab>
+</Tabs>
+
+## Domain Transfer
+
+Once payment is confirmed, your domain is automatically registered and transferred to your specified registrar account.
+
+<Expandable title="Transfer Time" default-open="false">
+  Most domain transfers complete within 24 hours, though some extensions may take up to 72 hours depending on registry policies.
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="WHOIS Privacy" default-open="false">
+    Protect your personal information with WHOIS privacy protection included free for the first year.
+  </Expandable>
+  <Expandable title="DNS Management" default-open="false">
+    Configure DNS settings and manage name servers directly from your account dashboard.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="info">
+  All purchases include a 30-day money-back guarantee for standard domain registrations.
+</Callout>
+
+## Pricing Structure
+
+| Domain Type | Registration | Renewal | Transfer |
+|-------------|--------------|---------|----------|
+| Standard | $9.99/year | $9.99/year | $9.99 |
+| Premium | $99+ | $99+ | $99+ |
+| Country TLD | $19.99+ | $19.99+ | $19.99+ |
+
+<Update label="2024-08-20" description="v2.4.0" tags={["feature"]}>
+  ## New Features
+  - Added cryptocurrency payment options
+  - Enhanced escrow protection for high-value domains
+</Update>

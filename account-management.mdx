@@ -1,0 +1,105 @@
+---
+title: Account Management
+description: Managing your domains and account settings
+---
+
+## Account Dashboard
+
+Your HugeDomains account dashboard provides a centralized location to manage all your domains, billing information, and account preferences. Access it anytime to monitor your portfolio and make updates.
+
+<Columns cols={2}>
+  <Card title="Domain Portfolio" icon="folder" href="#portfolio">
+    View and manage all your registered domains.
+  </Card>
+  <Card title="Billing History" icon="receipt" href="#billing">
+    Track payments, invoices, and renewal dates.
+  </Card>
+</Columns>
+
+## Domain Management
+
+Once registered, you can manage various aspects of your domains directly through your account.
+
+<Steps>
+  <Step title="Access Domain" icon="settings">
+    Select a domain from your portfolio to view details.
+  </Step>
+  <Step title="Configure DNS" icon="globe">
+    Update name servers and DNS records.
+  </Step>
+  <Step title="Manage Privacy" icon="eye-off">
+    Enable or disable WHOIS privacy protection.
+  </Step>
+  <Step title="Set Renewals" icon="calendar">
+    Configure auto-renewal preferences.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Enable auto-renewal to prevent accidental domain expiration and ensure continuous ownership.
+</Callout>
+
+## Security Settings
+
+Protect your account with robust security measures and monitoring tools.
+
+<Tabs>
+  <Tab title="Two-Factor Auth" icon="shield">
+    Add an extra layer of security with 2FA.
+
+    ````javascript
+    const security = await enable2FA({
+      method: 'app',
+      phone: '+1234567890'
+    });
+    ````
+  </Tab>
+  <Tab title="Login Alerts" icon="bell">
+    Receive notifications for account access.
+
+    ````python
+    alerts = api.configure_alerts(
+        login_notifications=True,
+        suspicious_activity=True
+    )
+    ````
+  </Tab>
+</Tabs>
+
+## Billing and Payments
+
+Manage your payment methods, view transaction history, and set up billing preferences.
+
+<Expandable title="Payment Methods" default-open="false">
+  Add multiple payment methods to your account for seamless renewals and purchases.
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="Invoice Management" default-open="false">
+    Download and manage all your invoices and receipts from the billing section.
+  </Expandable>
+  <Expandable title="Credit Management" default-open="false">
+    Apply account credits to future purchases and view credit history.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="info">
+  Set up billing alerts to receive reminders before domain renewals are due.
+</Callout>
+
+## Support Resources
+
+Access help articles, contact support, and find answers to common questions.
+
+| Resource Type | Description |
+|---------------|-------------|
+| Knowledge Base | Comprehensive articles and guides |
+| Ticket System | Submit support requests for personalized help |
+| Live Chat | Real-time assistance during business hours |
+| Community Forum | Connect with other domain owners |
+
+<Update label="2024-07-10" description="v2.3.0" tags={["improvement"]}>
+  ## Improvements
+  - Enhanced dashboard performance
+  - New bulk management tools for multiple domains
+</Update>
